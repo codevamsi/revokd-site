@@ -6,7 +6,7 @@
     <title>revokd</title>
     <meta
       name="description"
-      content="revokd gives a Cursor session a short-lived GitHub token for the repo it is in, then takes it back."
+      content="revokd gives an agent session the credentials it needs for the work in front of it, then revokes them."
     />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -27,8 +27,8 @@
       <section class="wrap hero">
         <h1>Access while<br />the agent needs it</h1>
         <p class="lede">
-          revokd gives a Cursor session a short-lived GitHub token for the repo
-          it is in, then takes it back.
+          revokd gives an agent session the credentials it needs for the work
+          in front of it, then revokes them.
         </p>
         <div class="actions">
           <a class="btn btn-primary" href="https://github.com/codevamsi/revokd"
@@ -47,24 +47,22 @@
             <span>01</span>
             <h3>Setup once</h3>
             <p>
-              <code>revokd setup</code> starts the background service, adds the
-              Cursor hooks, and connects GitHub. That is the only prompt.
+              A local service holds the real logins. The agent never keeps
+              them.
             </p>
           </article>
           <article class="step">
             <span>02</span>
             <h3>Grant when needed</h3>
             <p>
-              A <code>git</code> or <code>gh</code> command gets a token for the
-              workspace repo. The session does not keep your own login.
+              The session gets a scoped credential for that resource.
             </p>
           </article>
           <article class="step">
             <span>03</span>
             <h3>Take it back</h3>
             <p>
-              The grant ends when the turn ends, or after 15 minutes idle.
-              Access lasts only while the agent needs it.
+              The grant ends with the turn, or after 15 minutes idle.
             </p>
           </article>
         </div>
