@@ -46,9 +46,28 @@ a {
 }
 
 .logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font-size: 18px;
   font-weight: 600;
   letter-spacing: -0.03em;
+}
+
+.logo img {
+  display: block;
+  border-radius: 7px;
+}
+
+.footer .logo {
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.footer .logo img {
+  border-radius: 5px;
 }
 
 .nav-link {
